@@ -1,0 +1,8 @@
+name = "cm99-gaming"
+main = "src/index.js"
+compatibility_date = "2026-12-26"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cm99-gaming-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
